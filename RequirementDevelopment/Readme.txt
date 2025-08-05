@@ -1,0 +1,1 @@
+Directorio destinado a alojar los activos vinculados con el desarrollo de requerimientos y arquitectura.

@@ -1,0 +1,1 @@
+Directorio destinado a alojar los activos vinculados con la planificación y control del proyecto.

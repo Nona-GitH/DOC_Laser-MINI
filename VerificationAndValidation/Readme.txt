@@ -1,0 +1,1 @@
+Directorio destinado a alojar los activos vinculados con actividades de verificación y Validación.

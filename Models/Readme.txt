@@ -1,0 +1,1 @@
+Directorio destinado a almacenar los activos vinculados con el modelado del sistema, en general corresponderán a archivos de extensión *.EAP (Enterprise Architect Project)
